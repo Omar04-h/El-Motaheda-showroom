@@ -1,0 +1,43 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+h1, h2{
+    color: gold;
+}
+.box {
+    display: block;
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    border: 2px solid gold;
+    border-radius: 10px;
+    text-align: left;
+}
+.rtl {
+    direction: rtl;
+    text-align: right;
+}
+.map {
+    display: block;
+    width: 60%;
+    height: 350px;
+    margin: 20px auto;
+    border: 2px solid gold;
+    border-radius: 10px;
+}
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+td {
+    padding: 8px 15px;
+    border: 1px solid gold;
+}
+a {
+    display: block;
+    margin-top: 20px;
+    color: gold;
+}

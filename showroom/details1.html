@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Skoda Octavia A7
+        </title>
+        <link rel="stylesheet" href="details1.css">
+    </head>
+    <body>
+        <h1>
+            Skoda Octavia A7
+        </h1>
+        <img src="skodaa71.jpg" width="400">
+        <div class="gallery">
+            <img src="skodaa71.jpg" onclick="openImg(this.src)" width="100">
+            <img src="skodaa72.jpg" onclick="openImg(this.src)" width="100">
+            <img src="skodaa73.jpg" onclick="openImg(this.src)" width="100">
+            <img src="skodaa74.jpg" onclick="openImg(this.src)" width="100">
+            <img src="skodaa75.jpg" onclick="openImg(this.src)" width="100">
+            <img src="skodaa76.jpg" onclick="openImg(this.src)" width="100">
+        </div>
+        <div id="viewer">
+            <span id="close" onclick="closeImg()">X</span>
+            <img id="big">
+            <script>
+                function openImg(src) {
+                    document.getElementById("big").src = src;
+                    document.getElementById("viewer").style.display = "block";
+                }
+                function closeImg() {
+                    document.getElementById("viewer").style.display = "none";
+                }
+            </script>
+        </div>
+        <table border="1" align="center" cellpadding="10">
+            <tr><td>Model | موديل</td><td>2018</td></tr>
+            <tr><td>Price | السعر</td><td>850,000</td></tr>
+            <tr><td>Engine | المحرك</td><td>1600 cc</td></tr>
+            <tr><td>Transmission | نقل الحركة</td><td>Automatic</td></tr>
+            <tr><td>Color | اللون</td><td>Red | أحمر</td></tr>
+            <tr><td>Details | التفاصيل</td><td>فابريكه بالكامل - الفئه التانيه - Airbags - ABS - Eco - مرايات ضم -شاشه - سينسور بارك - ليد نهاري - تحكم طاره كامل - رخصه سنه مرور الغربيه
+            </td></tr>
+        </table>
+        <a href="cars.html">Back to Cars | العودة إلى السيارات</a>
+    </body>
+</html>

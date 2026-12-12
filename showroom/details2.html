@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Lancer Puma
+        </title>
+        <link rel="stylesheet" href="details1.css">
+    </head>
+    <body>
+        <h1>
+            Lancer Puma
+        </h1>
+        <img src="puma1.jpg" width="400">
+        <div class="gallery">
+            <img src="puma1.jpg" onclick="openImg(this.src)" width="100">
+            <img src="puma2.jpg" onclick="openImg(this.src)" width="100">
+            <img src="puma3.jpg" onclick="openImg(this.src)" width="100">
+            
+        </div>
+        <div id="viewer">
+            <span id="close" onclick="closeImg()">X</span>
+            <img id="big">
+            <script>
+                function openImg(src) {
+                    document.getElementById("big").src = src;
+                    document.getElementById("viewer").style.display = "block";
+                }
+                function closeImg() {
+                    document.getElementById("viewer").style.display = "none";
+                }
+            </script>
+        </div>
+        <table border="1" align="center" cellpadding="10">
+            <tr><td>Model | موديل</td><td>2012</td></tr>
+            <tr><td>Price | السعر</td><td>850,000</td></tr>
+            <tr><td>Engine | المحرك</td><td>1600 cc</td></tr>
+            <tr><td>Transmission | نقل الحركة</td><td>Automatic</td></tr>
+            <tr><td>Color | اللون</td><td>Red | أحمر</td></tr>
+            <tr><td>Details | التفاصيل</td><td>اعلى فئه - سوبر اكشن - فابريكا بالكامل - Airbags - ABS - شاشه - رخصه شهرين مرور القاهره</td></tr>
+        </table>
+        <a href="cars.html">Back to Cars | العودة إلى السيارات</a>
+    </body>
+</html>

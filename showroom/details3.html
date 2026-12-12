@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Hyundai Avante
+        </title>
+        <link rel="stylesheet" href="details1.css">
+    </head>
+    <body>
+        <h1>
+            Hyundai Avante
+        </h1>
+        <img src="avante1.jpg" width="400">
+        <div class="gallery">
+            <img src="avante1.jpg" onclick="openImg(this.src)" width="100">
+            <img src="avante2.jpg" onclick="openImg(this.src)" width="100">
+            <img src="avante3.jpg" onclick="openImg(this.src)" width="100">
+            <img src="avante4.jpg" onclick="openImg(this.src)" width="100">
+            <img src="avante5.jpg" onclick="openImg(this.src)" width="100">
+            <img src="avante6.jpg" onclick="openImg(this.src)" width="100">
+        </div>
+        <div id="viewer">
+            <span id="close" onclick="closeImg()">X</span>
+            <img id="big">
+            <script>
+                function openImg(src) {
+                    document.getElementById("big").src = src;
+                    document.getElementById("viewer").style.display = "block";
+                }
+                function closeImg() {
+                    document.getElementById("viewer").style.display = "none";
+                }
+            </script>
+        </div>
+        <table border="1" align="center" cellpadding="10">
+            <tr><td>Model | موديل</td><td>2007</td></tr>
+            <tr><td>Price | السعر</td><td>850,000</td></tr>
+            <tr><td>Engine | المحرك</td><td>1600 cc GDI</td></tr>
+            <tr><td>Milage | عداد</td><td>175,000</td></tr>
+            <tr><td>Transmission | نقل الحركة</td><td>Automatic</td></tr>
+            <tr><td>Color | اللون</td><td>Silver | فضي</td></tr>
+            <tr><td>Details | التفاصيل</td><td> تاني فئه - Airbags - ABS - Eco - تحكم طاره كامل - تكيف تاتش - سخانات كراسي - شاشه - مرايات ضم - رخصه سنه ونص مرور الاميريه - فابريكا يالكامل عدا بعض المرمات من الخارج</td></tr>
+        </table>
+        <a href="cars.html">Back to Cars | العودة إلى السيارات</a>
+    </body>
+</html>

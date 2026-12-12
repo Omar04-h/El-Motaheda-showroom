@@ -1,0 +1,31 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+h1{
+    color:gold;
+}
+.car{
+    display: inline-block;
+    width: 270px;
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid gold;
+    border-radius: 10px;
+}
+a{
+    display: block;
+    color: gold;
+    margin-top: 20px;
+}
+.car {
+  vertical-align: top;
+}
+
+.car img {
+  width: 240px;
+  height: 320px;
+  object-fit: cover;
+}
